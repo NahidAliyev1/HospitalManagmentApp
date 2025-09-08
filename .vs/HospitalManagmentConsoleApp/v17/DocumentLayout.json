@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\entites\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\entites\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\entites\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\entites\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\interfaces\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\interfaces\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\exceptions\\hospitalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\exceptions\\hospitalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\entites\\hospitalstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\entites\\hospitalstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\entites\\baseentity\\personbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\entites\\baseentity\\personbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|c:\\users\\user\\desktop\\zeducat\\hospitalmanagmentconsoleapp\\hospitalmanagmentconsoleapp\\enums\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF56AD46-083F-494D-8EA1-D1CBF57D8D11}|HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp.csproj|solutionrelative:hospitalmanagmentconsoleapp\\enums\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Entites\\Doctor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\Doctor.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Entites\\Doctor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:27:06.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:16:25.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HospitalException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Exceptions\\HospitalException.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Exceptions\\HospitalException.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Exceptions\\HospitalException.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Exceptions\\HospitalException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:13:46.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HospitalStats.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\HospitalStats.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Entites\\HospitalStats.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\HospitalStats.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Entites\\HospitalStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:48:27.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPerson.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Interfaces\\IPerson.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Interfaces\\IPerson.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Interfaces\\IPerson.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Interfaces\\IPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:47:48.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Entites\\Patient.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\Patient.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Entites\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:42:09.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Program.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:37:32.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonBase.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\BaseEntity\\PersonBase.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Entites\\BaseEntity\\PersonBase.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Entites\\BaseEntity\\PersonBase.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Entites\\BaseEntity\\PersonBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:40:43.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Enums\\Gender.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Enums\\Gender.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:39:25.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Enums\\Department.cs",
+              "RelativeDocumentMoniker": "HospitalManagmentConsoleApp\\Enums\\Department.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Zeducat\\HospitalManagmentConsoleApp\\HospitalManagmentConsoleApp\\Enums\\Department.cs",
+              "RelativeToolTip": "HospitalManagmentConsoleApp\\Enums\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:38:30.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
